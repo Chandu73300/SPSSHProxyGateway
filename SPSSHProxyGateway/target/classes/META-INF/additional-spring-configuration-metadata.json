@@ -1,0 +1,7 @@
+{"properties": [
+  {
+    "name": "server.config.baseLocation",
+    "type": "java.lang.String",
+    "description": "A description for 'server.config.baseLocation'"
+  }
+]}
